@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "bun lint",
     "format": "bun fmt",
-    "format:check": "bun fmt --check"
+    "format:check": "bun fmt --check",
+    "typecheck": "bun check"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.8",
