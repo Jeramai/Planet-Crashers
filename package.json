@@ -6,9 +6,10 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "oxlint",
-    "format": "oxfmt",
-    "format:check": "oxfmt --check"
+    "lint": "bun lint",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "typecheck": "bun check"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.8",
@@ -26,8 +27,6 @@
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.5",
     "@types/three": "^0.185.0",
-    "oxfmt": "^0.66.0",
-    "oxlint": "^1.81.0",
     "postcss": "^8.5.6",
     "tailwindcss": "^4",
     "typescript": "^5.9.3"
@@ -37,5 +36,6 @@
     "last 2 Firefox versions",
     "last 2 Safari versions",
     "last 2 Edge versions"
-  ]
+  ],
+  "packageManager": "bun@1.5.0"
 }
